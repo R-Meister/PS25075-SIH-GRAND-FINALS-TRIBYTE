@@ -325,23 +325,3 @@ sihproject/
 │   └── package.json      # Node dependencies
 └── README.md
 ```
-
-## 🎯 Development Workflow
-
-1. Create a new branch for your feature
-2. Make changes and test locally
-3. Commit with descriptive messages
-4. Push and create a pull request
-5. Request review from team members
-
-## 📄 License
-
-[Add your license here]
-
-## 👥 Contributors
-
-[Add your team members here]
-
----
-
-**Need help?** Open an issue or contact the team lead.
