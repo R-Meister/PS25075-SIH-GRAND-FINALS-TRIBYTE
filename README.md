@@ -1,8 +1,124 @@
-# AgroVision - AI-Powered Crop Disease Diagnosis 🌾
+# AgroVision - Gamified Platform for Sustainable Farming
 
-A full-stack web application for diagnosing crop diseases using AI, with gamification features to engage farmers.
+**Team TRIBYTE's Final Contribution for Problem Statement PS25075**
 
-## 🚀 Quick Start with Dev Container
+A comprehensive platform combining gamified learning with AI-powered crop disease diagnosis to promote sustainable farming practices among Indian farmers.
+
+---
+
+## Project Demo
+
+[![AgroVision Demo](https://img.youtube.com/vi/8zUWeQG9PRw/maxresdefault.jpg)](https://www.youtube.com/watch?v=8zUWeQG9PRw)
+
+**[Watch Full Demo on YouTube](https://www.youtube.com/watch?v=8zUWeQG9PRw)**
+
+---
+
+## Project Overview
+
+AgroVision is built around **two core modules** designed to educate and empower farmers:
+
+### 1. **Duolingo-Based Learning Path Module**
+An engaging, gamified educational platform that teaches sustainable farming practices through:
+- **Interactive lessons** organized in a skill-tree format
+- **Calibration quiz** to assess farmer's current knowledge level
+- **Progressive difficulty** with units covering soil health, water management, pest control, and more
+- **XP and leveling system** to track progress and maintain engagement
+- **Panchayat leaderboards** to foster healthy competition among local farmers
+- **Streak tracking** to encourage daily learning habits
+- **PKVY rewards** (Paramparagat Krishi Vikas Yojana) for milestone achievements
+- **Multi-language support** (7 Indian languages) for accessibility
+
+This module follows a Duolingo-inspired approach where farmers progress through bite-sized lessons, earn points, unlock achievements, and compete with peers—making agricultural education fun and accessible.
+
+### 2. **AI-Powered Disease Prediction Module**
+A sophisticated diagnostic tool leveraging dual AI agents for accurate crop disease identification:
+- **Multi-step diagnostic form** with image upload and contextual questions
+- **Dual AI analysis** using OpenAI GPT-4 and Google Gemini 2.0 Pro
+- **Weather integration** for environmental context
+- **Real-time chat** for follow-up questions and clarifications
+- **Treatment recommendations** with actionable steps
+- **Historical tracking** of diagnoses and treatments
+
+---
+
+## Lessons Learned & Advice for Future SIH Aspirants
+
+### **Our Experience: Why We Didn't Win First Place**
+
+While we're proud of what we built, we learned valuable lessons that future participants should consider:
+
+**The Core Issue:** We focused heavily on the **Disease Prediction module** (the "extra feature") and didn't fully polish the **Gamified Learning Path** (the core requirement of PS25075).
+
+### **Key Takeaways for Future Participants:**
+
+1. **Build the Core First**
+   - The problem statement's primary requirement should be your **top priority**
+   - Get the core functionality to a **production-ready state** before adding extras
+   - Judges evaluate primarily based on how well you solve the stated problem
+
+2. **Time Management is Critical**
+   - We spent ~60% of our time on disease prediction (the "wow factor")
+   - We should have spent ~80% on the learning platform (the actual requirement)
+   - **Lesson:** Impressive extras don't compensate for an incomplete core
+
+3. **Polish the Primary Feature**
+   - Our learning module worked but lacked the refinement judges expected
+   - The disease prediction was impressive but wasn't the main evaluation criteria
+   - **Lesson:** A polished core beats a flashy extra every time
+
+4. **Stick to the Problem Statement**
+   - Read the PS multiple times and ensure you understand the **primary objective**
+   - Additional features should **enhance**, not overshadow, the core solution
+   - **Lesson:** Innovation is great, but relevance is critical
+
+5. **Iterate on Core Features**
+   - We should have done more user testing on the learning path
+   - The disease prediction got all our testing attention
+   - **Lesson:** Your best feature should be the one they asked for
+
+### **What We Did Right:**
+
+- Full-stack implementation with modern tech
+- Excellent UI/UX with smooth animations
+- Multi-language support for accessibility
+- Comprehensive gamification mechanics
+- Strong technical architecture
+
+### **Our Advice:**
+
+> **"Build what they asked for first, build it well, then add the extras."**
+
+If you're working on a similar problem statement:
+1. **Week 1-2:** Core feature development (80% complete)
+2. **Week 3:** Polish and user testing of core features
+3. **Week 4:** Add impressive extras that complement the core
+4. **Final Days:** Integration, bug fixes, and presentation prep
+
+Don't make our mistake—the judges want to see you solve **their problem** exceptionally well, not a different problem you found more interesting.
+
+---
+
+## Tech Stack
+
+### Frontend
+- **React 19** with Vite
+- **Tailwind CSS v4** for modern styling
+- **Framer Motion** for smooth animations
+- **Lucide React** for beautiful icons
+- **Axios** for API communication
+
+### Backend
+- **FastAPI** for high-performance REST API
+- **PostgreSQL** for robust data storage
+- **Google Cloud Storage** for image management
+- **OpenAI GPT-4** for AI diagnosis (Agent 1)
+- **Google Gemini 2.0 Pro** for AI diagnosis (Agent 2)
+- **SQLAlchemy** for database ORM
+
+---
+
+## Quick Start with Dev Container
 
 ### Prerequisites
 - [Docker Desktop](https://www.docker.com/products/docker-desktop)
